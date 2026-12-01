@@ -1,18 +1,64 @@
-<h1 align="center">Hi 👋, I'm Fidy</h1>
-<h3 align="center">A passionate fullstack developer from Madagascar</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=fidykely&label=Profile%20views&color=0e75b6&style=flat" alt="fidykely" /> </p>
-
-- 👨‍💻 All of my projects are available at [https://nw-portfolio-fidy.vercel.app/](https://nw-portfolio-fidy.vercel.app/)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://fb.com/profile.php?id=100004683916160" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="profile.php?id=100004683916160" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://nw-portfolio-fidy.vercel.app/">
+    <img src="./assets/banner.svg" alt="Fidiniaina Ratsimanohatra — Senior AI & Automation Developer. An AI agent pipeline running live: call, transcription, LLM, CRM, ticket." width="100%" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://codeigniter.com" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" alt="codeigniter" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://symfony.com" target="_blank" rel="noreferrer"> <img src="https://symfony.com/logos/symfony_black_03.svg" alt="symfony" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://nw-portfolio-fidy.vercel.app/"><img src="https://img.shields.io/badge/portfolio-live-d4ff3f?style=flat-square&labelColor=08090b" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/fidy-niaina-107273319/"><img src="https://img.shields.io/badge/linkedin-fidy--niaina-d4ff3f?style=flat-square&labelColor=08090b" alt="LinkedIn" /></a>
+  <a href="mailto:fidy.ratsimanohatra@gmail.com"><img src="https://img.shields.io/badge/email-say%20hi-d4ff3f?style=flat-square&labelColor=08090b" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=fidykely&label=profile%20views&color=d4ff3f&style=flat-square" alt="Profile views" />
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=fidykely&show_icons=true&locale=en&layout=compact" alt="fidykely" /></p>
+## `$ whoami`
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=fidykely&" alt="fidykely" /></p>
+I'm **Fidy**, a senior AI & automation developer based in Antananarivo, Madagascar (UTC+3, remote-friendly).
+
+I design AI systems that do real work in production, not just demos: agents that call tools, live call transcription, LLM pipelines and n8n workflows plugged into CRMs, phones and mobile apps.
+
+I started out labelling LiDAR point clouds for self-driving cars in 2019. Today I build the systems that put those models to work.
+
+## `$ ls ./what-i-build`
+
+| What | In production |
+| --- | --- |
+| **AI agents & assistants**: tool calling, guardrails, logs that explain every decision | CRM assistant for a mobile app |
+| **Voice & live transcription**: calls transcribed as they happen, urgency detection, real-time hints for call agents | 24/7 contact center |
+| **n8n automations**: webhooks, generated documents, emails, CRM sync, retries and alerts | [Visalog](https://visalog.dz/) |
+| **Web robots & data**: Puppeteer bots that fill or read sites without an API, LLM scoring | [scrapHunter](https://github.com/FIDYKELY/scrapHunter) |
+
+## `$ cat ./featured.log`
+
+```text
+✓ visalog        100+ official form fields filled by robot per Schengen visa request,
+                 cover letters and checklists generated by OpenAI, all orchestrated in n8n
+✓ sunny-pool     photo of a test strip → vision model reads pH and chlorine → advice that
+                 takes tomorrow's weather into account
+✓ scraphunter    B2B prospecting: multi-source scraping, A–D lead scoring, push to HubSpot
+✓ contact-center live call analysis and dispatch for a 24/7 home-repair contact center
+```
+
+Case studies with screenshots → **[nw-portfolio-fidy.vercel.app](https://nw-portfolio-fidy.vercel.app/)**
+
+## `$ stack --installed`
+
+<p>
+  <b>AI</b>&nbsp; OpenAI · Claude · Mistral · tool calling · RAG · speech-to-text · vision<br />
+  <b>Automation</b>&nbsp; n8n · Puppeteer · webhooks · queues · cron
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,php,nodejs,express,python,postgres,mysql,vue,nuxtjs,ts,tailwind,docker,git,linux&theme=dark" alt="Laravel, PHP, Node.js, Express, Python, PostgreSQL, MySQL, Vue, Nuxt, TypeScript, Tailwind, Docker, Git, Linux" />
+</p>
+
+## `$ git log --stats`
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=fidykely&layout=compact&hide_border=true&bg_color=08090b&title_color=d4ff3f&text_color=b4b6b8&langs_count=8" alt="Top languages" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=fidykely&hide_border=true&background=08090b&ring=d4ff3f&fire=ff6a3d&currStreakLabel=d4ff3f&sideLabels=b4b6b8&currStreakNum=f3f2ec&sideNums=f3f2ec&dates=8a8f96&stroke=1a1e24" alt="GitHub streak" />
+</p>
+
+---
+
+<p align="center"><sub>Got a task you never want to do by hand again? <a href="mailto:fidy.ratsimanohatra@gmail.com">Let's automate it.</a></sub></p>
