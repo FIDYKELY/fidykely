@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://nw-portfolio-fidy.vercel.app/"><img src="https://img.shields.io/badge/portfolio-live-d4ff3f?style=flat-square&labelColor=08090b" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/fidy-niaina-107273319/"><img src="https://img.shields.io/badge/linkedin-fidy--niaina-d4ff3f?style=flat-square&labelColor=08090b" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/ratsimanohatra-fidiniaina-2913b8212/"><img src="https://img.shields.io/badge/linkedin-fidiniaina-d4ff3f?style=flat-square&labelColor=08090b" alt="LinkedIn" /></a>
   <a href="mailto:fidy.ratsimanohatra@gmail.com"><img src="https://img.shields.io/badge/email-say%20hi-d4ff3f?style=flat-square&labelColor=08090b" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=fidykely&label=profile%20views&color=d4ff3f&style=flat-square" alt="Profile views" />
 </p>
